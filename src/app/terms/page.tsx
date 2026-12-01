@@ -12,7 +12,7 @@ export default function TermsPage() {
     return (
         <LegalPage title="ข้อกำหนดและเงื่อนไข" updated="1 ธันวาคม 2569">
             <p>
-                การใช้งานเว็บไซต์ thebelievehouse.com ของโครงการ The Believe House ดำเนินการโดย PPTB PROPERTY (&ldquo;โครงการ&rdquo;) ถือว่าท่านรับทราบข้อกำหนดและเงื่อนไขต่อไปนี้
+                การใช้งานเว็บไซต์ thebelievehouse.com ของโครงการ The Believe House ดำเนินการโดย บริษัท พีพีทีบี พร็อพเพอร์ตี้ จำกัด (PPTB Property Co., Ltd.) ทะเบียนนิติบุคคลเลขที่ 0645566000457 (&ldquo;โครงการ&rdquo;) ถือว่าท่านรับทราบข้อกำหนดและเงื่อนไขต่อไปนี้
             </p>
 
             <h2>1. ข้อมูลแบบบ้าน ราคา และภาพประกอบ</h2>
