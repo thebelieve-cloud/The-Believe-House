@@ -9,19 +9,20 @@ export const metadata: Metadata = {
 };
 
 // เนื้อหาอ้างอิงสิ่งที่เว็บเก็บจริง: ฟอร์มลงทะเบียน (Google Forms/Sheets), Google Analytics (GA4), แผนที่ Google ที่ฝังไว้
-// ผู้ควบคุมข้อมูลใช้ชื่อ "โครงการ The Believe House" (ยังไม่มีชื่อนิติบุคคล) ช่องทางติดต่อ: โทร + LINE (ผู้ใช้เลือก 1 ธ.ค. 2569)
+// ผู้ควบคุมข้อมูล: PPTB PROPERTY ผู้ดำเนินโครงการ The Believe House (ผู้ใช้แจ้งชื่อ 1 ธ.ค. 2569) ช่องทางติดต่อ: โทร + LINE (ผู้ใช้เลือก 1 ธ.ค. 2569)
 export default function PrivacyPolicyPage() {
     return (
         <LegalPage title="นโยบายความเป็นส่วนตัว" updated="1 ธันวาคม 2569">
             <p>
-                โครงการ The Believe House (&ldquo;โครงการ&rdquo; หรือ &ldquo;เรา&rdquo;) ให้ความสำคัญกับการคุ้มครองข้อมูลส่วนบุคคลของผู้ใช้เว็บไซต์
+                PPTB PROPERTY ผู้ดำเนินโครงการ The Believe House (&ldquo;โครงการ&rdquo; หรือ &ldquo;เรา&rdquo;) ให้ความสำคัญกับการคุ้มครองข้อมูลส่วนบุคคลของผู้ใช้เว็บไซต์
                 thebelievehouse.com นโยบายนี้อธิบายว่าเราเก็บข้อมูลอะไร นำไปใช้อย่างไร และท่านมีสิทธิอะไรบ้าง
                 ตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562
             </p>
 
             <h2>1. ผู้ควบคุมข้อมูลส่วนบุคคล</h2>
             <p>
-                โครงการ The Believe House ซอยสามพราน 13 อำเภอสามพราน จังหวัดนครปฐม<br />
+                <strong>PPTB PROPERTY</strong> ผู้ดำเนินโครงการ The Believe House<br />
+                ซอยสามพราน 13 อำเภอสามพราน จังหวัดนครปฐม<br />
                 ติดต่อ: โทร <a href="tel:0909492492">090-949-2492</a> หรือ LINE <strong>@thebelieve</strong>
             </p>
 
