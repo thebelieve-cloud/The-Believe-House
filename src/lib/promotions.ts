@@ -19,6 +19,28 @@ export type Promotion = {
 
 export const promotions: Promotion[] = [
     {
+        // โปรเดือนธันวาคม 2569 (รูปต้นฉบับสี่เหลี่ยมจัตุรัส เติมพื้นเบลอบน-ล่างให้เป็น 4:5)
+        slug: "yearend-2569-scoopy",
+        title: "โปรโมชันส่งท้ายปี ซื้อทาวน์แฝด แถม Honda Scoopy i Club12",
+        summary: "เติมเต็มชีวิตบทใหม่ เมื่อซื้อทาวน์แฝด The Believe House รับฟรี Honda Scoopy i Club12 พร้อมล้อแม็กและกุญแจรีโมท มูลค่า 55,100 บาท",
+        highlights: [
+            "รับฟรี Honda Scoopy i Club12 ล้อแม็ก กุญแจรีโมท มูลค่า 55,100 บาท",
+            "สิทธิ์นี้สำหรับลูกค้าที่ซื้อทาวน์แฝดเท่านั้น",
+            "โปรโมชันตั้งแต่วันที่ 1–31 ธันวาคม 2569",
+        ],
+        conditions: [
+            "เงื่อนไขเป็นไปตามที่โครงการกำหนด",
+            "กรณีของแถมหมด บริษัทฯ ขอสงวนสิทธิ์มอบสินค้าที่มีมูลค่าใกล้เคียงทดแทน โดยไม่ต้องแจ้งให้ทราบล่วงหน้า",
+        ],
+        image: "/promotions/yearend-2569-scoopy.jpg",
+        imageAlt: "โปรโมชันส่งท้ายปี The Believe House สามพราน ซื้อทาวน์แฝด แถม Honda Scoopy i Club12 มูลค่า 55,100 บาท",
+        imageWidth: 1080,
+        imageHeight: 1350,
+        houseType: "vera",
+        startsAt: "2026-12-01T00:00:00+07:00",
+        endsAt: "2026-12-31T23:59:59+07:00",
+    },
+    {
         slug: "megasale-1111-iphone",
         title: "11.11 MEGA SALE ซื้อบ้านทาวน์แฝด แถม iPhone",
         summary: "จองทาวน์แฝด VERA ในเดือนพฤศจิกายน 2569 รับ iPhone Duo 256 GB มูลค่า 79,900 บาท",
