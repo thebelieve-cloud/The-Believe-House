@@ -1,7 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Concept from "@/components/Concept";
-import HouseTypes from "@/components/HouseTypes";
 import FloorPlans from "@/components/FloorPlans";
 import Facilities from "@/components/Facilities";
 import ConstructionProgress from "@/components/ConstructionProgress";
@@ -54,7 +53,6 @@ export default function Home() {
       <Hero />
       <Promotions />
       <FloorPlans />
-      <HouseTypes />
       <Concept />
       <Facilities />
       <ConstructionProgress />

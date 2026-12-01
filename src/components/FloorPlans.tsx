@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Maximize, Ruler, Map as MapIcon, Bed, Bath, Car, Sparkles, X, Expand, Calculator } from "lucide-react";
+import { ArrowRight, Ruler, Map as MapIcon, Bed, Bath, Car, Sparkles, X, Expand, Calculator } from "lucide-react";
 import { housePlans, PLAN_NOTE } from "@/lib/plans";
 import { houses } from "@/lib/houses";
 
@@ -40,8 +40,9 @@ export default function FloorPlans() {
         <section id="plans" aria-labelledby="plans-heading" className="py-24 md:py-32 bg-[#f7f3ee]">
             <div className="container mx-auto px-4 md:px-12 max-w-7xl">
                 <div className="text-center mb-10 md:mb-14">
-                    <span className="text-primary font-semibold tracking-wider text-sm md:text-base uppercase mb-2 block">Floor Plans</span>
-                    <h2 id="plans-heading" className="text-3xl md:text-5xl font-bold text-gray-900 mb-6">แบบแปลนบ้าน</h2>
+                    <span className="text-primary font-semibold tracking-wider text-sm md:text-base uppercase mb-2 block">House Types &amp; Floor Plans</span>
+                    {/* H2 คำหลักเดิมของส่วนแบบบ้าน (แผน SEO 26 พ.ย.) ย้ายมาไว้ที่นี่หลังเอาส่วนการ์ดแบบบ้านออก */}
+                    <h2 id="plans-heading" className="text-3xl md:text-5xl font-bold text-gray-900 mb-6">แบบบ้านสามพราน ที่ตอบโจทย์คุณ</h2>
                     <div className="w-24 h-1 bg-primary mx-auto rounded-full"></div>
                 </div>
 
@@ -142,7 +143,7 @@ export default function FloorPlans() {
                                 href={`/houses/${plan.slug}`}
                                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-4 py-3 font-semibold text-primary hover:bg-gray-100 transition-colors"
                             >
-                                <Maximize className="w-4 h-4" aria-hidden="true" /> ดูรายละเอียดและภาพบ้าน {plan.name}
+                                ดูบ้าน {plan.name} <ArrowRight className="w-4 h-4" aria-hidden="true" />
                             </Link>
                             {price && (
                                 <Link

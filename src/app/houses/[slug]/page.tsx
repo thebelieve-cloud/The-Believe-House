@@ -81,7 +81,7 @@ export default async function HousePage({ params }: { params: Promise<{ slug: st
             <section className="flex-grow py-16 md:py-24">
                 <div className="container mx-auto px-4 md:px-12 max-w-7xl">
                     <Link
-                        href="/#houses"
+                        href="/#plans"
                         className="inline-flex items-center gap-2 text-gray-500 hover:text-primary transition-colors mb-10 mt-6 font-light"
                     >
                         <ArrowLeft className="w-4 h-4" />
