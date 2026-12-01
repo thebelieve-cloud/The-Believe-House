@@ -81,8 +81,8 @@ export default function Footer() {
                 <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-xs text-white/50 font-light">
                     <p>&copy; {new Date().getFullYear()} The Believe House. All rights reserved.</p>
                     <div className="flex space-x-4 mt-4 md:mt-0">
-                        <a href="#" className="hover:text-white transition-colors">นโยบายความเป็นส่วนตัว</a>
-                        <a href="#" className="hover:text-white transition-colors">ข้อกำหนดและเงื่อนไข</a>
+                        <a href="/privacy-policy" className="hover:text-white transition-colors">นโยบายความเป็นส่วนตัว</a>
+                        <a href="/terms" className="hover:text-white transition-colors">ข้อกำหนดและเงื่อนไข</a>
                     </div>
                 </div>
             </div>

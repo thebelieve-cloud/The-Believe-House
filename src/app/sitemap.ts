@@ -27,6 +27,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
             changeFrequency: 'monthly' as const,
             priority: 0.8,
         })),
+        ...['/privacy-policy', '/terms'].map((p) => ({
+            url: `${baseUrl}${p}`,
+            lastModified: new Date('2026-12-01'),
+            changeFrequency: 'yearly' as const,
+            priority: 0.2,
+        })),
         {
             url: `${baseUrl}/loan-calculator`,
             lastModified: new Date('2026-11-25'),

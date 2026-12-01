@@ -122,6 +122,7 @@ export default function RegistrationForm() {
 
                             <p className="text-xs text-center text-gray-400 font-light mt-2 mb-4">
                                 *ข้อมูลของท่านจะถูกเก็บเป็นความลับและใช้เพื่อการติดต่อโครงการ The Believe เท่านั้น
+                                {" "}อ่าน<a href="/privacy-policy" target="_blank" className="underline underline-offset-2 hover:text-primary">นโยบายความเป็นส่วนตัว</a>
                             </p>
 
                             <button
