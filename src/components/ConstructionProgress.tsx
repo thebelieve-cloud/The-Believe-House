@@ -13,7 +13,7 @@ export default function ConstructionProgress() {
         "/project/house-4044.jpg",
         "/project/house-4053.jpg",
         "/project/house-4092.jpg",
-        "/project/house-4099.jpg",
+        "/project/entrance-2026-11.jpg", // ป้ายหน้าโครงการ ถ่ายใหม่ 30 พ.ย. 2569 (แทน house-4099)
         "/project/house-4113.jpg"
     ];
 
