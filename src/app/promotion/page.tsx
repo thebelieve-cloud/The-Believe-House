@@ -44,8 +44,12 @@ export default function PromotionPage() {
                         <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">โปรโมชันบ้านสามพราน</h1>
                         <div className="w-24 h-1 bg-primary mx-auto rounded-full mb-6"></div>
                         <p className="text-gray-600 max-w-2xl mx-auto text-lg font-light">
-                            ดีลพิเศษสำหรับผู้ที่จองบ้าน The Believe House ซอยสามพราน 13
-                            ทั้งบ้านแฝด VENITA และทาวน์แฝด VERA
+                            {/* ข้อความตามแบบบ้านของโปรที่มีอยู่ ไม่ให้บอกว่ามีโปรทั้งสองแบบเมื่อโปรใช้กับแบบเดียว */}
+                            {items.length > 0 && items.every((p) => p.houseType === "vera")
+                                ? "ดีลพิเศษสำหรับผู้ที่จองทาวน์แฝด VERA ที่ The Believe House ซอยสามพราน 13"
+                                : items.length > 0 && items.every((p) => p.houseType === "venita")
+                                  ? "ดีลพิเศษสำหรับผู้ที่จองบ้านแฝด VENITA ที่ The Believe House ซอยสามพราน 13"
+                                  : "ดีลพิเศษสำหรับผู้ที่จองบ้าน The Believe House ซอยสามพราน 13 ทั้งบ้านแฝด VENITA และทาวน์แฝด VERA"}
                         </p>
                     </div>
 
