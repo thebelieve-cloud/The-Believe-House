@@ -85,7 +85,7 @@ export default function PromotionPage() {
                                         </ul>
                                         <p className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-red-50 text-red-700 font-medium mb-6">
                                             <CalendarClock className="w-5 h-5" aria-hidden="true" />
-                                            หมดเขต {thaiDate(p.endsAt)}
+                                            {p.endsAt ? `หมดเขต ${thaiDate(p.endsAt)}` : "จนกว่าสิทธิ์จะหมด"}
                                         </p>
                                         {p.houseType && (
                                             <p className="mb-6">

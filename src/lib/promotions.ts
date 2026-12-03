@@ -1,6 +1,7 @@
 // ข้อมูลโปรโมชันของโครงการ
 // เพิ่มโปรใหม่: ใส่รูปไว้ที่ public/promotions/ แล้วเพิ่ม object ในรายการด้านล่าง
 // โปรที่เลยวันหมดเขต (endsAt) จะถูกซ่อนจากเว็บเองอัตโนมัติ
+// โปรที่ไม่มี endsAt ("จนกว่าสิทธิ์จะหมด") จะแสดงตลอด ต้องลบออกเองเมื่อสิทธิ์หมด
 
 export type Promotion = {
     slug: string;             // ใช้เป็น id ของการ์ด (#slug) บนหน้า /promotion
@@ -14,10 +15,31 @@ export type Promotion = {
     imageHeight: number;
     houseType?: "vera" | "venita";
     startsAt?: string;        // ISO date เวลาไทย เช่น "2026-11-01T00:00:00+07:00"
-    endsAt: string;           // ISO date เวลาไทย เช่น "2026-11-30T23:59:59+07:00"
+    endsAt?: string;          // ISO date เวลาไทย เช่น "2026-11-30T23:59:59+07:00" ไม่ใส่ = ไม่มีวันหมดเขต (จนกว่าสิทธิ์จะหมด)
 };
 
 export const promotions: Promotion[] = [
+    {
+        // ผู้ใช้แจ้ง 3 ธ.ค. 2569: ไม่มีวันหมดอายุ จนกว่าสิทธิ์จะหมด → ไม่ใส่ endsAt ต้องลบเองเมื่อสิทธิ์หมด
+        slug: "townhome-discount-200k",
+        title: "โปรโมชันลดแรง ทาวน์แฝด ส่วนลดสูงสุด 2 แสนบาท",
+        summary: "ซื้อบ้านทาวน์แฝด The Believe House สามพราน ซอย 13 รับส่วนลดสูงสุด 200,000 บาท จนกว่าสิทธิ์จะหมด",
+        highlights: [
+            "ส่วนลดสูงสุด 200,000 บาท",
+            "เฉพาะบ้านทาวน์แฝดเท่านั้น",
+            "ไม่มีวันหมดเขต จนกว่าสิทธิ์จะหมด",
+        ],
+        conditions: [
+            "เงื่อนไขเป็นไปตามที่บริษัทฯ กำหนด",
+            "สิทธิ์มีจำนวนจำกัด สอบถามสิทธิ์ที่เหลือกับฝ่ายขาย",
+        ],
+        image: "/promotions/townhome-discount-200k.jpg",
+        imageAlt: "โปรโมชันลดแรง The Believe House สามพราน ซอย 13 ทาวน์แฝด ส่วนลดสูงสุด 2 แสนบาท",
+        imageWidth: 1080,
+        imageHeight: 1350,
+        houseType: "vera",
+        startsAt: "2026-12-03T00:00:00+07:00",
+    },
     {
         // โปรเดือนธันวาคม 2569 (รูปต้นฉบับสี่เหลี่ยมจัตุรัส เติมพื้นเบลอบน-ล่างให้เป็น 4:5)
         slug: "yearend-2569-scoopy",
@@ -83,7 +105,7 @@ export const promotions: Promotion[] = [
 // โปรที่ยังไม่หมดเขต (และเริ่มแล้ว) ณ เวลาที่สร้างหน้า
 export function activePromotions(now: Date = new Date()): Promotion[] {
     return promotions.filter(
-        (p) => new Date(p.endsAt) >= now && (!p.startsAt || new Date(p.startsAt) <= now),
+        (p) => (!p.endsAt || new Date(p.endsAt) >= now) && (!p.startsAt || new Date(p.startsAt) <= now),
     );
 }
 
