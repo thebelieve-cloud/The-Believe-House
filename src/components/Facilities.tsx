@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Trees, ShieldCheck, Cctv, Dumbbell } from "lucide-react";
+import { ShieldCheck, Cctv, Sparkles } from "lucide-react";
 
 export default function Facilities() {
     const facilities = [
@@ -14,6 +14,11 @@ export default function Facilities() {
             icon: <Cctv className="w-8 h-8" strokeWidth={1.5} />,
             title: "CCTV รอบโครงการ",
             desc: "กล้องวงจรปิดครอบคลุมทุกจุดสำคัญภายในโครงการ"
+        },
+        {
+            icon: <Sparkles className="w-8 h-8" strokeWidth={1.5} />,
+            title: "แม่บ้านดูแลความสะอาด",
+            desc: "มีแม่บ้านดูแล เก็บขยะ และรักษาความสะอาดภายในโครงการ"
         }
     ];
 
@@ -37,7 +42,7 @@ export default function Facilities() {
                     </p>
                 </motion.div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 max-w-5xl mx-auto">
                     {facilities.map((fac, idx) => (
                         <motion.div
                             key={idx}
